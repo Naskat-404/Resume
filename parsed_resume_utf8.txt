@@ -1,0 +1,90 @@
+﻿CONTACT
+Phone
++966 56 815 8580
+Email
+sirelkhatimanas@gmail.com
+LinkedIn Profile
+Riyadh, Saudi Arabia
+Iqama Holder ΓÇó Available Now
+TECHNICAL SKILLS
+Data & Analysis
+ΓÇ║ Python
+ΓÇ║ SQL
+ΓÇ║ NumPy / Pandas
+ΓÇ║ Scikit-learn
+ΓÇ║ Matplotlib / Seaborn
+BI & Visualisation
+ΓÇ║ Tableau
+ΓÇ║ IBM Cognos
+ΓÇ║ Microsoft Excel
+CRM & Platforms
+ΓÇ║ Salesforce (Certified)
+ΓÇ║ WordPress / Divi
+Environments
+ΓÇ║ Jupyter Notebook
+ΓÇ║ Anaconda / Spyder
+CERTIFICATIONS
+Salesforce Sales Operations
+Professional Certificate Salesforce & Pathstream
+IBM Data Analytics
+Professional Certificate IBM
+EDUCATION
+BSc Computer Science
+Major: Data Science
+Multimedia University
+Malaysia
+Relevant coursework:
+ML, Data Mining, Database Systems, Statistical Analysis,
+Software Engineering
+LANGUAGES
+English ΓÇö Native
+Arabic ΓÇö Fluent
+Anas Ahmed
+Sirelkhatim
+Data & Business Analyst
+PROFESSIONAL SUMMARY
+Junior Data and Reporting Analyst with a background in sales operations
+and CRM management. Skilled in Python, SQL, Tableau, Excel, and
+Salesforce with hands-on experience analysing pipeline and business data
+to drive decisions. Delivered retail analytics insights across 246,000+
+transactions that shaped category-level business recommendations ΓÇö the
+kind of work typically assigned to mid-level analysts. Certified in Salesforce
+Sales Operations and IBM Data Analytics. Iqama holder seeking an entry-
+level data or reporting role in KSA.
+PROFESSIONAL EXPERIENCE
+Business Development Representative
+CT Event Asia ΓÇó Kuala Lumpur, Malaysia ΓÇó 2025
+ΓÇó Segmented target accounts by industry, company size, and seniority
+to prioritise highest-conversion prospect profiles.
+ΓÇó Tracked and analysed pipeline data in Salesforce CRM, monitoring
+conversion rates across engagement stages to identify drop-off points.
+ΓÇó Gathered qualitative data from C-suite and VP-level conversations to
+identify recurring pain points and improve targeting criteria.
+ΓÇó Monitored outreach performance metrics ΓÇö contact rates, response
+rates, and conversions ΓÇö to evaluate and adjust campaign strategy.
+Frontend Developer
+Top Operative AI ΓÇó Kuala Lumpur, Malaysia ΓÇó 2022
+ΓÇó Developed and customised client websites using WordPress and the
+Divi page builder framework.
+ΓÇó Assisted with front-end layout design and quality assurance testing of
+web deliverables.
+PROJECTS
+QVI Retail Analytics ΓÇö Chips Category Customer Behaviour
+Tools: Python, Pandas, Matplotlib, Seaborn, Excel
+ΓÇó Analysed 246,740 transactions across 71,287 customers over 12
+months; performed end-to-end data cleaning (outlier removal, date
+conversion, regex feature engineering) and identified top revenue
+segments ΓÇö Budget Older Families ($156.9k) and Mainstream Young
+Singles/Couples ($147.6k).
+ΓÇó Delivered five strategic recommendations to a category manager
+covering promotional prioritisation, range optimisation, and seasonal
+inventory planning.
+FSLSM Learning Style Prediction
+Tools: Python, Scikit-learn, NumPy, Pandas, Jupyter Notebook
+ΓÇó Applied supervised and unsupervised ML models to predict student
+learning preferences using the Felder-Silverman Learning Style Model;
+executed full pipeline from preprocessing through model evaluation
+across multiple classification algorithms.
+
+-- 1 of 1 --
+
